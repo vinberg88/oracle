@@ -67,6 +67,8 @@ machine without needing a separate virtual machine or dual-booting.
 
 NOW LETS START INSTALL KDE 6 VIA ORACLE 10 - WSL.
 
+DOWNLOAD ORACLE 10 HERE FOR WSL - https://drive.proton.me/urls/K3M03RNQA4#WUEVk29WjWJO
+
 ------------------------------------------------------
 
 LOGIN AS ROOT USER AND COPY AND PASTE THIS.
