@@ -6,7 +6,7 @@
 
 ---
   
-# oracle For WSL
+# Oracle For WSL
 
 WSL - Oracle - Build diffrent desktops via Oracle, Windows and WSL - From KDE to NIRI.
 
