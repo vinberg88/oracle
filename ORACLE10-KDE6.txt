@@ -71,6 +71,18 @@ DOWNLOAD ORACLE 10 HERE FOR WSL - https://drive.proton.me/urls/K3M03RNQA4#WUEVk2
 
 ------------------------------------------------------
 
+Install Oracel 10 root file via powershell or use Raft WSL.
+
+Go to download dir for Oracel and run this from powershell.
+
+wsl --install --from-file Orackel10rootfs.tar.gz --name Oracel10
+
+------------------------------------------------------
+
+Restart ORACEL 10 - Restart ORACEL 10 - Restart ORACEL 10 
+
+------------------------------------------------------
+
 LOGIN AS ROOT USER AND COPY AND PASTE THIS.
 
 NOTE - LOGIN AS ROOT USER FOR ORACLE 10
