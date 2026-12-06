@@ -33,10 +33,12 @@ Coming SONE...
 TOOLS THAT I USE FOR WSL AND ORACLE 10 - KDE 6 - 2026
 
 Raft WSL is a powerful tool for managing Windows Subsystem Linux Distros.
-https://apps.microsoft.com/detail/9msmjqd017x7?hl=en-US&gl=US
+
+    https://apps.microsoft.com/detail/9msmjqd017x7?hl=en-US&gl=US
 
 Use X410 - X Server for Windows 11 and it works well.
-https://apps.microsoft.com/detail/9pm8lp83g3l3?hl=en-US&gl=US
+     
+    https://apps.microsoft.com/detail/9pm8lp83g3l3?hl=en-US&gl=US
 
 About ORACLE 10 - https://www.oracle.com - 2026
 
@@ -58,7 +60,7 @@ other platforms too.
 
 Want more stuff about WSL - Windows 11 - MICROSOFT - Linux
 
-https://github.com/vinberg88/
+    https://github.com/vinberg88/
 
 ---
 
