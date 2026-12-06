@@ -2,6 +2,8 @@ ORACLE 10 - How to install Kde Plasma 6 - WSL - ORACLE 10 via Windows 11 - Linux
 
 DOWNLOAD ORACLE 10 HERE FOR WSL - https://drive.proton.me/urls/K3M03RNQA4#WUEVk29WjWJO
 
+Read More - https://github.com/vinberg88/oracle
+
 How to install KDE 6 via ORACLE 10 - WSL - GITHUB - TEXT
 https://github.com/vinberg88/oracle/blob/main/ORACLE10-KDE6.txt
 
@@ -21,6 +23,8 @@ Coming SONE...
    `/syyyyyyyyyyyyyyyyyyyyyyys+.       Find MORE desktops for wsl here: https://github.com/vinberg88
      `.:/+ooooooooooooooo+/:.`  
                                        Mail: viberg@duck.com
+
+                                       Read More - https://github.com/vinberg88/oracle
 
 TOOLS THAT I USE FOR WSL AND ORACLE 10 - KDE 6 - 2026
 
@@ -127,6 +131,8 @@ default=adolf
      `.:/+ooooooooooooooo+/:.`  
                                        Mail: viberg@duck.com
 
+                                       Read More - https://github.com/vinberg88/oracle
+
 ------------------------------------------------------
 
 Add user to sudoers file in terminal for ORACLE 10: sudo nano /etc/sudoers
@@ -231,6 +237,8 @@ Type hyfetch in terminal to test: hyfetch
    `/syyyyyyyyyyyyyyyyyyyyyyys+.       Find MORE desktops for wsl here: https://github.com/vinberg88
      `.:/+ooooooooooooooo+/:.`  
                                        Mail: viberg@duck.com
+
+                                       Read More - https://github.com/vinberg88/oracle
 
 ------------------------------------------------------
 
@@ -352,7 +360,6 @@ NOTE - Importent to look for ip. Last lines are IP-numbers for WSL in POWERSHELL
 
 NOW GO BACK TO ORACLE 10 Terminal and paste this.
 
-
 sudo systemctl unmask systemd-resolved.service
 sudo systemctl enable systemd-resolved.service
 
@@ -383,6 +390,8 @@ DONE - alot of problem fixed =]
    `/syyyyyyyyyyyyyyyyyyyyyyys+.       Find MORE desktops for wsl here: https://github.com/vinberg88
      `.:/+ooooooooooooooo+/:.`  
                                        Mail: viberg@duck.com
+
+                                       Read More - https://github.com/vinberg88/oracle
 
 ---------------------------------------
 
@@ -433,6 +442,10 @@ Type in terminal: kde6-x410 start
 
 -------------------------------------------
 
+Regards Mattias Vinberg - KDE 6 - ORACLE 10 - WSL - WINDOWS 11 - LINUX - SWEDEN - 2026
+
+-------------------------------------------
+
                                        OS: Oracle Linux Server 10.3 x86_64
       `-/+++++++++++++++++/-.`   
    `/syyyyyyyyyyyyyyyyyyyyyyys/.       Host: Windows Subsystem for Linux - Oracle10 (3.0.5.0)
@@ -447,7 +460,7 @@ Type in terminal: kde6-x410 start
      `.:/+ooooooooooooooo+/:.`  
                                        Mail: viberg@duck.com
 
-Regards Mattias Vinberg - KDE 6 - ORACLE 10 - WSL - WINDOWS 11 - LINUX - SWEDEN - 2026
+                                       Read More - https://github.com/vinberg88/oracle
 
 Oracle Linux is free to download, use and distribute and is provided in a variety of installation and deployment methods.
 
