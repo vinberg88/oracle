@@ -49,7 +49,7 @@ virtualization into one integrated offering. Oracle Linux provides the reliabili
 performance to run demanding SaaS, PaaS, and traditional enterprise workloads. 
 
 <p align="center">
-<a href="https://github.com/vinberg88">
+<a href="https://github.com/vinberg88/oracle/blob/main/ORACLE10-KDE6.txt">
 <img width="1920" height="1080" alt="ORACLE10-KDE" src="https://github.com/user-attachments/assets/359e858a-8434-4294-9e36-d0cd68975b03" />
 </p>
 
