@@ -10,7 +10,9 @@
 
 WSL - Oracle - Build diffrent desktops via Oracle, Windows and WSL - From KDE to NIRI.
 
-DOWNLOAD ORACLE 10 HERE FOR WSL - https://drive.proton.me/urls/K3M03RNQA4#WUEVk29WjWJO
+DOWNLOAD ORACLE 10 FOR WSL - https://drive.proton.me/urls/K3M03RNQA4#WUEVk29WjWJO
+
+Download ORACLE 10 VIA GITHUB - https://github.com/vinberg88/oracle/releases/tag/1.1.0
 
 ---
 
@@ -23,6 +25,10 @@ performance to run demanding SaaS, PaaS, and traditional enterprise workloads.
 ---
 
 First desktop build for Oracel 10 is KDE 6 via WSL.
+
+Download ORACLE 10 VIA GITHUB...
+
+    ttps://github.com/vinberg88/oracle/releases/tag/1.1.0
 
 How to install KDE 6 via ORACLE 10 - WSL - GITHUB - TEXT
 
