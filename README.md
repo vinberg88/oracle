@@ -66,3 +66,9 @@ Want more stuff about WSL - Windows 11 - MICROSOFT - Linux
 
 Regards, Mattias Vinberg - Stockholm - Sweden - 2026
 
+<p align="center">
+<a href="https://github.com/vinberg88">
+<img width="636" height="290" alt="04" src="https://github.com/user-attachments/assets/92dcb18b-5a1c-4c72-b220-20288985eb8d" />
+</p>
+
+---
