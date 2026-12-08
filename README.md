@@ -42,16 +42,6 @@ How to install KDE 6 via ORACLE 10 - WSL - YouTUBE - MOVIE
 
     Coming SONE...
 
-TOOLS THAT I USE FOR WSL AND ORACLE 10 - KDE 6 - 2026
-
-Raft WSL is a powerful tool for managing Windows Subsystem Linux Distros.
-
-    https://apps.microsoft.com/detail/9msmjqd017x7?hl=en-US&gl=US
-
-Use X410 - X Server for Windows 11 and it works well.
-     
-    https://apps.microsoft.com/detail/9pm8lp83g3l3?hl=en-US&gl=US
-
 About ORACLE 10 - https://www.oracle.com - 2026
 
 ORACLE 10 Linux combines the fundamental building blocks of modern IT infrastructure: operating system, containers, and
@@ -62,6 +52,16 @@ performance to run demanding SaaS, PaaS, and traditional enterprise workloads.
 <a href="https://github.com/vinberg88/oracle/blob/main/ORACLE10-KDE6.txt">
 <img width="1920" height="1080" alt="ORACLE10-KDE" src="https://github.com/user-attachments/assets/359e858a-8434-4294-9e36-d0cd68975b03" />
 </p>
+
+TOOLS THAT I USE FOR WSL AND ORACLE 10 - KDE 6 - 2026
+
+Raft WSL is a powerful tool for managing Windows Subsystem Linux Distros.
+
+    https://apps.microsoft.com/detail/9msmjqd017x7?hl=en-US&gl=US
+
+Use X410 - X Server for Windows 11 and it works well.
+     
+    https://apps.microsoft.com/detail/9pm8lp83g3l3?hl=en-US&gl=US
 
 About KDE 6 plasma - https://kde.org
 
