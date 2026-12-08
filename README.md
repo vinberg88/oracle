@@ -10,9 +10,13 @@
 
 WSL - Oracle - Build diffrent desktops via Oracle, Windows and WSL - From KDE to NIRI.
 
-DOWNLOAD ORACLE 10 FOR WSL - https://drive.proton.me/urls/K3M03RNQA4#WUEVk29WjWJO
+DOWNLOAD ORACLE 10 FOR WSL
+    
+    https://drive.proton.me/urls/K3M03RNQA4#WUEVk29WjWJO
+    
+Download ORACLE 10 VIA GITHUB
 
-Download ORACLE 10 VIA GITHUB - https://github.com/vinberg88/oracle/releases/tag/1.1.0
+    https://github.com/vinberg88/oracle/releases/tag/1.1.0
 
 ---
 
