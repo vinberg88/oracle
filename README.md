@@ -32,7 +32,7 @@ First desktop build for Oracel 10 is KDE 6 via WSL.
 
 Download ORACLE 10 VIA GITHUB...
 
-    ttps://github.com/vinberg88/oracle/releases/tag/1.1.0
+    https://github.com/vinberg88/oracle/releases/tag/1.1.0
 
 How to install KDE 6 via ORACLE 10 - WSL - GITHUB - TEXT
 
