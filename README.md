@@ -28,9 +28,7 @@ performance to run demanding SaaS, PaaS, and traditional enterprise workloads.
 
 ---
 
-First desktop build for Oracel 10 is KDE 6 via WSL.
-
-# How to install KDE 6 via ORACLE 10 - WSL - GITHUB - TEXT
+How to install KDE 6 via ORACLE 10 - WSL - GITHUB - TEXT
 
     https://github.com/vinberg88/oracle/blob/main/ORACLE10-KDE6.txt
 
